@@ -1,0 +1,5 @@
+## Please make any changes you want, I want this game to be fun for all
+### Also, come up with some better game names
+
+# Overview
+Math-RPG from a top level is an RPG style math game (if you couldn't tell from the shitty name it has currently). Essentially, I wanted to take a simple math game and somehow turn it into a looting RPG. The main character will be constantly leveling through experience and getting more gear to become stronger to fight the enemies that are in his path. This on it's own does not make it unique. However, I think with the battle system it could make it unique. Each stage will be a handful of battles against enemies. To hit an enemy you first must solve a math problem. Instead of solving a math problem like 4+4 = ?? You instead will be given a number like 1004 and you must make the equation up yourself. This can be as easy as 1000+4 to as difficult as you want to make it. The key is that the more factors/numbers you use in the equation the more you'll hit the enemy for.
